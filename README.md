@@ -172,8 +172,6 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | ENG-2470-1.webp | The power station at Obninsk | [RIA Novosti archive, image #409173 / Pavel Bykov, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:RIAN_archive_409173_World's_first_nuclear_power_plant_in_Obninsk.jpg) |
 | ENG-2500-1.webp | Malcom McLean, who had the idea, 1957 | [Maersk Line, Wikimedia Commons, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Malcolm_McLean_at_railing,_Port_Newark,_1957_(7312751706).jpg) |
 | ENG-2500-2.webp | Containers in a port in New Jersey | [Albert E. Theberge / NOAA, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg) |
-| ENG-2510-1.webp | The Nautilus | [USN official photo # 199068, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:USS_Nautilus_SSN-571_-underway.jpg) |
-| ENG-2510-2.webp | Hyman Rickover, who led the building of the ship | [US Navy, Wikimedia Commons, public domain](https://commons.wikimedia.org/wiki/File:Hyman_Rickover_inspecting_USS_Nautilus.jpg) |
 | ENG-2520-1.webp | A belt of this kind | [Gerdbrendel, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Seatbelt.jpg) |
 | ENG-2520-2.webp | A Volvo of 1959 | [Lars-Göran Lindgren Sweden, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Volvo_P_12104_4-Door_Sedan_1959.jpg) |
 | ENG-2530-1.webp | Unimate pours coffee in a show, 1967 | [Frank Q. Brown, Los Angeles Times, Wikimedia Commons, CC BY 4.0](https://commons.wikimedia.org/wiki/File:Unimate_pouring_coffee_for_a_woman_at_Biltmore_Hotel,_1967.jpg) |
@@ -187,7 +185,6 @@ Pictures used on the event cards of [The Continuum Library](https://expressiomor
 | ENG-2645-1.webp | The dam and its lake, 2022 | [Diego Delso, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Presa_de_Asuán,_Egipto,_2022-04-01,_DD_73-80_PAN.jpg) |
 | ENG-2650-1.webp | Martin Cooper with the phone, 2007 | [Rico Shen, Wikimedia Commons, CC BY-SA 2.5 tw](https://commons.wikimedia.org/wiki/File:2007Computex_e21Forum-MartinCooper.jpg) |
 | ENG-2650-2.webp | The first mobile phone of this kind in the shops | [Redrum0486, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:DynaTAC8000X.jpg) |
-| ENG-2660-1.webp | Codes as we see them, and as a scanner sees them | [Hans Haase, Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:GTIN_Barcodes_of_coke_bottles_-_what_you_see_and_what_the_barcode_scanner_see_2_IMG_2908_2913_2919.JPG) |
 | ENG-2670-1.webp | Concorde | [Eduard Marmet, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_03.jpg) |
 | ENG-2670-2.webp | The cockpit | [Christian Kath, Wikimedia Commons, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:ConcordeCockpitSinsheim.jpg) |
 | ENG-2680-1.webp | A test GPS satellite in a museum | [Blervis, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:GPS-0012_San_Diego_Air_&_Space_Museum.jpg) |
